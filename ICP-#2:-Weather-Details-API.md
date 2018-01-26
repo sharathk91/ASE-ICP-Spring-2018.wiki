@@ -14,5 +14,5 @@ ASE ICP #2: Get weather details by passing State and city
 3.when we give state as IL and city as Chicago the following is the output
  ![weather details for chicago](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%202/Documentation/weather%20for%20chicago.png)
 
-Source Code Link: 
-[https://github.com/sharathk91/ASE-ICP-Spring-2018/tree/master/ICP%202/Source](Source code uploaded)
+Source Code Link:
+[Source code uploaded](https://github.com/sharathk91/ASE-ICP-Spring-2018/tree/master/ICP%202/Source)
