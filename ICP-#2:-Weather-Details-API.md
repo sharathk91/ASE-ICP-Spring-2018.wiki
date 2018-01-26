@@ -5,3 +5,8 @@ ASE ICP #2: Get weather details by passing State and city
 4.Using wunderGround API passed the two values which gives the details of temperature, wind, humidity, pressure etc..
 
 #ScreenShots
+1. ![weather details for dallas](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%202/Documentation/weather%20for%20dallas.png)
+
+2. ![weather details for chicago](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%202/Documentation/weather%20for%20chicago.png)
+
+Source Code Link: [Source code uploaded](https://github.com/sharathk91/ASE-ICP-Spring-2018/tree/master/ICP%202/Source)
