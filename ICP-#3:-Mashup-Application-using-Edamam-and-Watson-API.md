@@ -9,6 +9,9 @@ Application using Edamam API
 8.The API then returns the nutrition details of the item passed in the form of JSON
 9.The required details like calories and weight is read from the json and passed to the HTML for viewing in the webpage.
 Screenshots:
+![login](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%203/Documentation/login_App1.png)
+![input](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%203/Documentation/input.png)
+![outpit](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%203/Documentation/output_App1.png)
 Application to convert text to speech using watson
 1.Login to Watson API and register to get the Api username and password
 2.Create a webstorm bootstrap project
@@ -19,3 +22,6 @@ Application to convert text to speech using watson
 7.Then, the function will call the watson API using the URL with the api username and password of the user
 8.The API then returns the converted speech of the text passed in the form of wav format
 9.The received output is played through the audio control
+Screenshots:
+![speech login](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%203/Documentation/speech%20login.png)
+https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%203/Documentation/speech%20output.png
