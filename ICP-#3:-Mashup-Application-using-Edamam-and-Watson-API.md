@@ -31,4 +31,4 @@
 **Screenshots:**
 
 ![speech login](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%203/Documentation/speech%20login.png)
-https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%203/Documentation/speech%20output.png
+![speech output](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%203/Documentation/speech%20output.png)
