@@ -4,7 +4,7 @@ Source Code Link:
 1. Open Android studio and create a new project named "ASE_ICP_4"
 2. Then create a new Activity named "Login" which is the first screen when the android app is launched
 3. Now android studio by default binds the above created activity "Login" in the android_manifest.xml file 
-4. When an activity is created android studio by default creates xml file for that screen. In my case the xml is "activity_login".This xml is used to show the front end view of the screen
+4. When an activity is created android studio by default creates xml file for that screen In my case the xml is "activity_login".This xml is used to show the front end view of the screen
 5.Now create two EditText controls by drag & drop to read username/password from the UI in the xml file
 6.Give the id to each control created in the xml file
 7.Now read the values in the Login activity to check whether the credentials given by user are correct or not
