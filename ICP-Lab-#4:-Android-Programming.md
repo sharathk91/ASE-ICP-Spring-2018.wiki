@@ -1,3 +1,5 @@
+Source Code Link:
+[Source code Link](https://github.com/sharathk91/ASE-ICP-Spring-2018/tree/master/ICP%204/Source/ASE_ICP_4)
 **Steps for creating the android in class program**
 1. Open Android studio and create a new project named "ASE_ICP_4"
 2. Then create a new Activity named "Login" which is the first screen when the android app is launched
@@ -14,3 +16,8 @@
 13.Create new API keys by registering into the Translate Yandex API 
 14.on successful response, show the received text in the UI.
 ScreenShots:
+1.![Login Screen](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%204/Documentation/login.png)
+2.![credentials](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%204/Documentation/creds.png)
+3.![Translate screen](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%204/Documentation/translate%20screen.png)
+4.![Input given to be translated](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%204/Documentation/translate%20data.png)
+5.![Converted text output](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%204/Documentation/output.png)
