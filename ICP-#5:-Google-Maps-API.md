@@ -11,3 +11,4 @@ ICP #5: Google maps API
 9. Now add the latitude and longitude to the marker to show the current location when the map is ready.
 
 Screenshots:
+![Current Location](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%205/Documentation/google%20maps.png)
