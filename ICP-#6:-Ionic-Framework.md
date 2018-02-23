@@ -7,4 +7,6 @@ The following are the steps to create an ionic application with Login and  Regis
 5. Now go to command prompt where the Ionic application is present and run the command with ionic serve to run the application in web browser.
 
 Screenshots:
-  
+![Login page](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%206/Documentation/login.png)
+
+![Register](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%206/Documentation/register.png)  
