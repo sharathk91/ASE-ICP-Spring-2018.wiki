@@ -15,4 +15,9 @@
 13. We can also get the list of images the user has uploaded to the firebase storage
 
 **Screenshots**
- 
+
+ ![Login page](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%207/Documentation/login.png)
+![Upload image](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%207/Documentation/upload.png)
+![Image uploaded](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%207/Documentation/image%20uploaded.png)
+![Firebase storage before uploading](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%207/Documentation/firebase%20database.png)
+![Firebase storage after uploading](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%207/Documentation/firebase%20after%20adding%20image.png)
