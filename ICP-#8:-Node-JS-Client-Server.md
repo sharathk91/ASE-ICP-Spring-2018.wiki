@@ -17,3 +17,10 @@
 
 **Screenshots**
 
+![Web services](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%208/Documentation/web%20service.png)
+
+![Server Console](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%208/Documentation/server_console.png)
+
+![Rest Service](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%208/Documentation/Rest%20Service.png)
+
+![JSON Output](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%208/Documentation/Json_output.png)
