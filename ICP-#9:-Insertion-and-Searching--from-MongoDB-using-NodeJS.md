@@ -27,3 +27,13 @@
 16. Using the Mongo DB collections and database search the data from database using the find function 
 17. Give the phone number as the search parameter in the find function to get the data from Mongo
 18. Now iterate the document from Mongo and print the details like first name,last name,phoneno, email, class id,state and city in the console.
+
+**Screenshots**
+
+![Insert Data](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%209/Documentation/4.png)
+
+![Inserted data into Mongo](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%209/Documentation/1.png)
+
+![Inserted 2nd document](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%209/Documentation/2.png)
+
+![Searched Data from mongo db](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%209/Documentation/3.png)
