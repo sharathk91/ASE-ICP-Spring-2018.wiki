@@ -16,10 +16,14 @@
 
 9. Create a JS file for inserting the data into Mongo DB in the Node JS application
 10. Create a mongo client to connect the mongo db using the url created
-11. Define all the parameters to insert the data into the Mongo Database
+11. Define all the parameters to insert the data into the Mongo Database like class id, first name,last name, phone no, email, address,city,state.
 12. Using the database collection and database name insert each data into Mongo DB
 13. Now print the data inserted into the console if the insertion is success
 
 **Searching Data  from Mongo DB**
 
-14. 
+14. Create a JS file to search the data from Mongo DB
+15. Create a mongo client to connect the mongo db using the url created
+16. Using the Mongo DB collections and database search the data from database using the find function 
+17. Give the phone number as the search parameter in the find function to get the data from Mongo
+18. Now iterate the document from Mongo and print the details like first name,last name,phoneno, email, class id,state and city in the console.
