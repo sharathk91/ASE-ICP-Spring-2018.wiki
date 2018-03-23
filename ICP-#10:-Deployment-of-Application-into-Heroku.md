@@ -32,6 +32,11 @@
 22. we can run the application from the heroku by opening the application from the heroku cloud
 
 **Screenshots**
- 
 
+ ![push repo to heroku](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%2010/Documentation/push%20to%20heroku.png)
 
+![Heroku cloud](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%2010/Documentation/heroku%20cloud.png)
+
+![Home at heroku](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%2010/Documentation/home%20page%20in%20heroku.png)
+
+![output in heroku](https://raw.githubusercontent.com/sharathk91/ASE-ICP-Spring-2018/master/ICP%2010/Documentation/output%20in%20heroku.png)
